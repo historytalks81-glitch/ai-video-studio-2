@@ -67,7 +67,7 @@ jobs:
       - name: Render frames ${{ matrix.range }}
         run: |
           mkdir -p out
-          npx remotion render src/index.ts ThorHeadShort out/part_${{ matrix.i }}.mp4 --gl=swangle --concurrency=4 --codec=h264 --pixel-format=yuv420p --crf=18 --muted --frames=${{ matrix.range }}
+          npx remotion render src/index.ts ThorHeadShort out/part_${{ matrix.i }}.mp4 --gl=swangle --concurrency=4 --timeout=300000 --codec=h264 --pixel-format=yuv420p --crf=18 --muted --frames=${{ matrix.range }}
       - uses: actions/upload-artifact@v4
         with:
           name: part-${{ matrix.i }}
@@ -125,7 +125,7 @@ jobs:
         run: |
           mkdir -p out/stills
           for fr in 18 90 174 234 330 450; do
-            npx remotion still src/index.ts ThorHeadShort out/stills/frame_$(printf %04d $fr).png --gl=swangle --frame=$fr
+            npx remotion still src/index.ts ThorHeadShort out/stills/frame_$(printf %04d $fr).png --gl=swangle --timeout=300000 --frame=$fr
           done
       - run: python3 scripts/make_sheet.py
       - uses: actions/upload-artifact@v4
