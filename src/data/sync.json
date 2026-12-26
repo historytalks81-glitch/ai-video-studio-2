@@ -1,0 +1,62 @@
+{
+  "fps": 60,
+  "voDurationSeconds": 8.83,
+  "durationSeconds": 9.4,
+  "beats": {
+    "hookEnd": 1.85,
+    "minuteBannerStart": 1.88,
+    "minuteBannerEnd": 4.2,
+    "actionCut": 1.85,
+    "impactTime": 3.85,
+    "gauntletCut": 5.35,
+    "gauntletBounce": 5.82,
+    "aftermathCut": 7.05
+  },
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 0.72,
+      "text": "what if thor"
+    },
+    {
+      "start": 0.72,
+      "end": 1.78,
+      "text": "went for the head?"
+    },
+    {
+      "start": 1.92,
+      "end": 2.75,
+      "text": "minute one."
+    },
+    {
+      "start": 2.88,
+      "end": 3.92,
+      "text": "stormbreaker buries"
+    },
+    {
+      "start": 3.92,
+      "end": 5.25,
+      "text": "into thanos's neck,"
+    },
+    {
+      "start": 5.38,
+      "end": 6.08,
+      "text": "the gauntlet"
+    },
+    {
+      "start": 6.08,
+      "end": 6.96,
+      "text": "hits the mud,"
+    },
+    {
+      "start": 7.12,
+      "end": 7.86,
+      "text": "and nobody"
+    },
+    {
+      "start": 7.86,
+      "end": 8.88,
+      "text": "turns to dust."
+    }
+  ]
+}
